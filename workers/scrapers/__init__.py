@@ -1,0 +1,7 @@
+from workers.scrapers.indeed_scraper import scrape_indeed
+from workers.scrapers.linkedin_scraper import scrape_linkedin
+from workers.scrapers.naukri_scraper import scrape_naukri
+from workers.scrapers.wellfound_scraper import scrape_wellfound
+from workers.scrapers.foundit_scraper import scrape_foundit
+from workers.scrapers.cutshort_scraper import scrape_cutshort
+from workers.scrapers.instahyre_scraper import scrape_instahyre
